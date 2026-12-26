@@ -1,0 +1,29 @@
+{
+  "id": "superai-24",
+  "slug": "basic-pitch-guitar",
+  "name_en": "SuperAI Basic Pitch Transcriber",
+  "name_zh": "SuperAI 音频扒谱师",
+  "version": "1.0.0",
+  "category": "audio-3d",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "Apache-2.0",
+  "intent_tags": [
+    "audio",
+    "music",
+    "midi",
+    "transcription",
+    "guitar",
+    "扒谱",
+    "音频转MIDI",
+    "乐谱"
+  ],
+  "summary_en": "Lightweight polyphonic audio-to-MIDI note transcriber with pitch-bend detection for guitar, piano, and studio stems.",
+  "summary_zh": "轻量级复音音频转 MIDI 扒谱工具，支持吉他、钢琴与人声旋律精准识别并导出工程谱。",
+  "homepage": "https://superai.fan/plugins/basic-pitch-guitar",
+  "zero_trust_verified": true
+}
